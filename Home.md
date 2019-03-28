@@ -1,6 +1,6 @@
 # Welcome to the coq_ssreflect_practice wiki!
 ## manual
-- [Coq reference Manual] (https://coq.inria.fr/refman/index.html)
+- [Coq reference Manual](https://coq.inria.fr/refman/index.html)
 ## references
 - [Coq Contribs](https://github.com/coq-contribs)
 - [Formalizing 100 Theorems](http://www.cs.ru.nl/~freek/100)
